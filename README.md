@@ -9,4 +9,4 @@ The official website for **VØX BROWSER** — the hacker-grade Android browser.
 > The app itself is **closed source**. This repository contains only the public website
 > (HTML/CSS/JS + assets) used for distribution and information.
 
-© 2026 VØX Software · MPL-2.0 for site assets based on Cryndal Browser docs.
+© 2026 VØX Software · All rights reserved.
