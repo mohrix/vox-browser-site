@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohrix.github.io/vox-browser/sitemap.xml
